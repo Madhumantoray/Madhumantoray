@@ -5,6 +5,9 @@
 Final-year B.Tech student in AI and ML at BIT Mesra, graduating September 2027. I build full-stack apps and retrieval systems, mostly in Python and JavaScript.
 
 <a href="https://www.linkedin.com/in/madhumanto-ray-b82ba228b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/Someone9_9_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://www.instagram.com/_atri_9"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.facebook.com/madhumanto.tabletennis"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 <a href="mailto:raymadhumanto@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://3w-social-theta.vercel.app"><img src="https://img.shields.io/badge/Live%20app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="3W Social live app" /></a>
 
