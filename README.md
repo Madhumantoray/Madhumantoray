@@ -2,7 +2,7 @@
 
 # Hi! Madhumanto Ray here 👋
 
-Final-year B.Tech student in AI and ML at BIT Mesra, graduating September 2027. I build full-stack apps and retrieval systems, mostly in Python and JavaScript.
+🎓 B.Tech AIML @ BIT Mesra | 💻 Software Developer | 🤖 ML Intern
 
 <a href="https://www.linkedin.com/in/madhumanto-ray-b82ba228b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://x.com/Someone9_9_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
@@ -12,6 +12,10 @@ Final-year B.Tech student in AI and ML at BIT Mesra, graduating September 2027. 
 <a href="https://3w-social-theta.vercel.app"><img src="https://img.shields.io/badge/Live%20app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="3W Social live app" /></a>
 
 </div>
+
+### 🚀 About Me
+
+I'm an AI and ML undergraduate who builds systems end to end, and most of my projects start with a question a library can't answer for me. How do you keep academic search multilingual without losing ranking quality? Research-X expands one query into ten languages, then ranks the results with a diversity penalty and clusters them. How do you pull a usable sentiment signal out of financial news? A FinBERT model served behind FastAPI, with the pipeline built around it. I ship things people can actually open too, like 3W Social, a React and MongoDB feed that's live on the internet. Next I want a 2027 internship or early-career role where applied ML and backend systems are the main event.
 
 ### 🛠️ Tech Stack
 
