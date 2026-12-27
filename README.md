@@ -15,7 +15,7 @@
 
 ### 🚀 About Me
 
-I'm an AI and ML engineer who likes building systems end to end, from the model and the API behind it to the interface people actually use. I care about the problems a library can't answer, and about shipping things people can open rather than things that only run in a notebook. Next I want a 2027 role where applied ML and backend systems are the main event.
+I'm an AI and ML engineer who likes building systems end to end, from the model and the API behind it to the interface people actually use. I care about the problems a library can't answer, and about shipping things people can open rather than things that only run in a notebook.
 
 ### 🛠️ Tech Stack
 
