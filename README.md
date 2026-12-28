@@ -64,7 +64,8 @@ I'm an AI and ML engineer who likes building systems end to end, from the model 
 
 - **[Research-X](https://github.com/Madhumantoray/Research-X)**: multilingual academic search. One query becomes ten languages, then embedding ranking with a diversity penalty and topic clustering. FastAPI + Next.js.
 - **[event-driven-commerce](https://github.com/Madhumantoray/event-driven-commerce)**: e-commerce backend split into services over Kafka, with idempotent consumers, a transactional outbox and a dead-letter queue.
-- **[3W Social](https://github.com/Madhumantoray/3w-social)**: black-and-white public social feed with image posts, likes and comments. React + Express + MongoDB. [Live app](https://3w-social-theta.vercel.app)
+- **[3W Social](https://github.com/Madhumantoray/3w-social)**: black-and-white public social feed with image posts, likes and comments. React + Express + MongoDB.
+  - **[Open the live app →](https://3w-social-theta.vercel.app)**
 
 ---
 
