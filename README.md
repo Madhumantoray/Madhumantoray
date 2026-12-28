@@ -9,9 +9,9 @@
 <a href="https://www.linkedin.com/in/madhumanto-ray-b82ba228b"><img src="https://img.shields.io/badge/LinkedIn-1E3C5E?style=for-the-badge&logo=linkedin&logoColor=F5C518" alt="LinkedIn" /></a>
 <a href="https://x.com/Someone9_9_"><img src="https://img.shields.io/badge/X-1E3C5E?style=for-the-badge&logo=x&logoColor=F5C518" alt="X" /></a>
 <a href="https://www.instagram.com/_atri_9"><img src="https://img.shields.io/badge/Instagram-1E3C5E?style=for-the-badge&logo=instagram&logoColor=F5C518" alt="Instagram" /></a>
-<a href="https://www.facebook.com/madhumanto.tabletennis"><img src="https://img.shields.io/badge/Facebook-1E3C5E?style=for-the-badge&logo=facebook&logoColor=F5C518" alt="Facebook" /></a>
+
 <a href="mailto:raymadhumanto@gmail.com"><img src="https://img.shields.io/badge/Email-1E3C5E?style=for-the-badge&logo=gmail&logoColor=F5C518" alt="Email" /></a>
-<a href="https://3w-social-theta.vercel.app"><img src="https://img.shields.io/badge/Live%20app-1E3C5E?style=for-the-badge&logo=vercel&logoColor=F5C518" alt="3W Social live app" /></a>
+
 
 </div>
 
