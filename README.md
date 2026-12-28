@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/batman-hero.webp" width="100%" alt="Gotham skyline at night: a gold neural network training in the sky above the rooftops, with the bat signal behind it" />
+<img src="assets/batman-hero-drift.webp" width="100%" alt="Gotham skyline at night with a large bat signal drifting and flickering across the sky, and a chibi Batman standing at the top left" />
 
 # Hi! Madhumanto Ray here 👋
 
