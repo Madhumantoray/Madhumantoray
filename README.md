@@ -58,7 +58,7 @@ I'm an AI and ML engineer who likes building systems end to end, from the model 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
----
+<img src="assets/batman-emblem.webp" width="100%" alt="Animated gold bat emblem on a navy band, glowing and pulsing between two fading gold rules" />
 
 ### What I'm building
 
