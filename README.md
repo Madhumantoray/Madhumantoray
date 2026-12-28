@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/batman-hero-flying.webp" width="100%" alt="Gotham skyline at night with a chibi Batman flying across the sky carrying a gold orb, and another chibi Batman standing at the top left" />
+<img src="assets/batman-hero-horizontal.webp" width="100%" alt="Gotham skyline at night with a chibi Batman gliding left and right across the sky carrying a gold orb, and a thought bubble beside the standing chibi Batman at the top left that reads Welcome heroes" />
 
 # Hi! Madhumanto Ray here 👋
 
