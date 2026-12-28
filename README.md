@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/batman-hero.png" width="100%" alt="Gotham skyline at night: Batman on a rooftop under a bat signal" />
+<img src="assets/batman-hero.webp" width="100%" alt="Gotham skyline at night: a gold neural network training in the sky above the rooftops, with the bat signal behind it" />
 
 # Hi! Madhumanto Ray here 👋
 
